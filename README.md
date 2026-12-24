@@ -1,2 +1,21 @@
-# monitor-esfuerzo-descargas
+# Monitor de esfuerzo
+
 Instaladores y actualizaciones de Monitor de esfuerzo para Windows y macOS.
+
+**[Descargar la última versión estable](https://github.com/mcjeikk/monitor-esfuerzo-descargas/releases/latest)**
+
+En la sección **Assets** de la versión, elige el archivo que corresponda a tu equipo. El número de versión forma parte del nombre.
+
+| Equipo | Instalador |
+| --- | --- |
+| Windows 10 u 11 | Archivo que comienza con `MonitorEsfuerzo-Setup-` y termina en `.exe` |
+| Mac con Apple Silicon, instalación en tu cuenta | Archivo que termina en `-Instalador-AppleSilicon.pkg` |
+| Mac con Intel o Apple Silicon, instalación para el equipo | Archivo que termina en `-macOS.pkg` |
+
+Los paquetes de Mac requieren macOS 14.2 o posterior. La instalación para el equipo puede solicitar una cuenta administradora.
+
+## Si ya tienes el monitor
+
+Abre **Estado del monitor → Actualizaciones → Buscar ahora** y pulsa **Actualizar** cuando aparezca el aviso. Si tienes una llamada en curso o cambios pendientes, termina la llamada y completa tus ediciones antes de continuar. No hace falta desinstalar la versión anterior.
+
+Los archivos `.sha256` permiten comprobar las descargas. Para consultar las novedades de cada entrega, abre el [historial de versiones](https://github.com/mcjeikk/monitor-esfuerzo-descargas/releases).
