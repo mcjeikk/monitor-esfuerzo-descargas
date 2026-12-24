@@ -27,3 +27,7 @@ Desde la [versión 0.13.65](https://github.com/mcjeikk/monitor-esfuerzo-descarga
 ## Archivar tableros
 
 Desde la [versión 0.13.66](https://github.com/mcjeikk/monitor-esfuerzo-descargas/releases/tag/v0.13.66) puedes archivar un proyecto desde **Estado del monitor → Tableros**. En **Tu día** sus tareas quedan disponibles para consulta y sus horas siguen sumando en cada jornada. Para recuperar un tablero que antes habías ocultado, elige **Privacidad avanzada → Pasar a archivados** y pulsa **Guardar tableros**.
+
+## Consultar el historial
+
+En **Tu día → Ayuda → Llamadas y registros** puedes consultar las llamadas y los cambios de otras fechas sin perder el borrador. Para revisar un envío del día, elige **Ver detalle** en la fila **Registros**.
