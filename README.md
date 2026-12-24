@@ -19,3 +19,7 @@ Los paquetes de Mac requieren macOS 14.2 o posterior. La instalación para el eq
 Abre **Estado del monitor → Actualizaciones → Buscar ahora** y pulsa **Actualizar** cuando aparezca el aviso. Si tienes una llamada en curso o cambios pendientes, termina la llamada y completa tus ediciones antes de continuar. No hace falta desinstalar la versión anterior.
 
 Los archivos `.sha256` permiten comprobar las descargas. Para consultar las novedades de cada entrega, abre el [historial de versiones](https://github.com/mcjeikk/monitor-esfuerzo-descargas/releases).
+
+## Reuniones próximas
+
+Desde la [versión 0.13.65](https://github.com/mcjeikk/monitor-esfuerzo-descargas/releases/tag/v0.13.65) puedes pulsar **Descartar** junto a una reunión próxima en **Tu día**. La cita sigue en Outlook. Para recuperarla, abre **Actividades descartadas** y elige **Volver a mostrar**. Esta acción solo afecta a la cita elegida.
