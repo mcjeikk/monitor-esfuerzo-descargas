@@ -31,3 +31,9 @@ Desde la [versión 0.13.66](https://github.com/mcjeikk/monitor-esfuerzo-descarga
 ## Consultar el historial
 
 En **Tu día → Ayuda → Llamadas y registros** puedes consultar las llamadas y los cambios de otras fechas sin perder el borrador. Para revisar un envío del día, elige **Ver detalle** en la fila **Registros**.
+
+## Preparar la jornada
+
+En **Tu día**, abre **+ Agregar tarea** en el tablero que corresponda. Puedes anotar una estimación y empezar con 0 h ejecutadas. Elegirás cuándo finalizar la tarea. Si ya empezó una reunión, también puedes crearla en ejecución con 0 h y añadir el tiempo después.
+
+**Reuniones próximas** aparece desplegada al entrar. Cada tablero vacío indica cómo crear la primera tarea. Cuando eliges otra fecha, el monitor consulta la agenda en segundo plano y reintenta una vez si OneDrive se demora.
