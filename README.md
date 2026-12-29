@@ -32,6 +32,10 @@ Desde la [versión 0.13.66](https://github.com/mcjeikk/monitor-esfuerzo-descarga
 
 En **Tu día → Ayuda → Llamadas y registros** puedes consultar las llamadas y los cambios de otras fechas sin perder el borrador. Para revisar un envío del día, elige **Ver detalle** en la fila **Registros**.
 
+## Registrar una reunión del día
+
+Si abriste **Tu día** antes de una reunión, puedes sumar el tiempo a su tarea cuando ya empezó. Revisa las horas, la descripción y el estado antes de confirmar. Si cambia el horario durante la edición, el monitor muestra el horario anterior y el nuevo para que revises la suma.
+
 ## Preparar la jornada
 
 En **Tu día**, abre **+ Agregar tarea** en el tablero que corresponda. Puedes anotar una estimación y empezar con 0 h ejecutadas. Elegirás cuándo finalizar la tarea. Si ya empezó una reunión, también puedes crearla en ejecución con 0 h y añadir el tiempo después.
