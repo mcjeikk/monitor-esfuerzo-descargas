@@ -40,6 +40,8 @@ Si abriste **Tu día** antes de una reunión, puedes sumar el tiempo a su tarea 
 
 Al desplegar una tarea de un tablero por sprints, pulsa **Cambiar sprint** y elige el destino. Si dejas **Mantener PB**, la tarea cambia de sprint y conserva su PB y sus fechas. Para cambiar también el PB, elígelo en la lista del nuevo sprint o búscalo por número.
 
+En **Mantener** puedes consultar las fechas del sprint actual. **Mantener PB** muestra también el nombre y el sprint del PB si están disponibles. Si falta espacio, el detalle aparece debajo del selector.
+
 Cuando cambias **Fecha de inicio**, la fecha del título se ajusta si sigue la plantilla del tablero. Revisa el nuevo título y el destino antes de confirmar. **Deshacer** recupera los valores guardados.
 
 ## Preparar la jornada
