@@ -36,6 +36,12 @@ En **Tu día → Ayuda → Llamadas y registros** puedes consultar las llamadas 
 
 Si abriste **Tu día** antes de una reunión, puedes sumar el tiempo a su tarea cuando ya empezó. Revisa las horas, la descripción y el estado antes de confirmar. Si cambia el horario durante la edición, el monitor muestra el horario anterior y el nuevo para que revises la suma.
 
+## Cambiar de sprint y reprogramar tareas
+
+Al desplegar una tarea de un tablero por sprints, pulsa **Cambiar sprint** y elige el destino. Si dejas **Mantener PB**, la tarea cambia de sprint y conserva su PB y sus fechas. Para cambiar también el PB, elígelo en la lista del nuevo sprint o búscalo por número.
+
+Cuando cambias **Fecha de inicio**, la fecha del título se ajusta si sigue la plantilla del tablero. Revisa el nuevo título y el destino antes de confirmar. **Deshacer** recupera los valores guardados.
+
 ## Preparar la jornada
 
 En **Tu día**, abre **+ Agregar tarea** en el tablero que corresponda. Puedes anotar una estimación y empezar con 0 h ejecutadas. Elegirás cuándo finalizar la tarea. Si ya empezó una reunión, también puedes crearla en ejecución con 0 h y añadir el tiempo después.
