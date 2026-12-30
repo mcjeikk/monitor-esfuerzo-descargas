@@ -38,6 +38,8 @@ Si abriste **Tu día** antes de una reunión, puedes sumar el tiempo a su tarea 
 
 ## Cambiar de sprint y reprogramar tareas
 
+Al pulsar **+ Agregar tarea**, el borrador se abre con la descripción y los campos del tablero a la vista. El cursor queda en el título. Puedes plegar y volver a abrir la tarea con la flecha sin perder lo escrito.
+
 Al desplegar una tarea de un tablero por sprints, pulsa **Cambiar sprint** y elige el destino. Si dejas **Mantener PB**, la tarea cambia de sprint y conserva su PB y sus fechas. Para cambiar también el PB, elígelo en la lista del nuevo sprint o búscalo por número.
 
 En **Mantener** puedes consultar las fechas del sprint actual. **Mantener PB** muestra también el nombre y el sprint del PB si están disponibles. Si falta espacio, el detalle aparece debajo del selector.
