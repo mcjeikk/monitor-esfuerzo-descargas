@@ -30,7 +30,7 @@ Desde la [versión 0.13.66](https://github.com/mcjeikk/monitor-esfuerzo-descarga
 
 ## Actualizar tareas y calendario
 
-En **Tu día**, pulsa **Actualizar tareas** junto a la fecha para consultar el trabajo de la jornada. Si recibiste una invitación para hoy, pulsa **Actualizar calendario** en la fila **Calendario**. Con Outlook conectado, puedes pedir una copia nueva aunque la última actualización haya sido hace unos segundos.
+En **Tu día**, pulsa **Actualizar tareas** junto a la fecha para consultar el trabajo de la jornada. Si recibiste una invitación para hoy, pulsa **Actualizar calendario** en la fila **Calendario**. Con Outlook conectado, el monitor pide una copia nueva y consulta las tareas de hoy al mismo tiempo, aunque la última actualización haya sido hace unos segundos.
 
 Si OneDrive tarda, puedes seguir trabajando o cancelar la espera. Si estás editando, **Ver actualización** te permite decidir si reemplazas los cambios sin registrar.
 
