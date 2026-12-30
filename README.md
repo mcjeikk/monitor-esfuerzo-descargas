@@ -28,6 +28,10 @@ Desde la [versión 0.13.65](https://github.com/mcjeikk/monitor-esfuerzo-descarga
 
 Desde la [versión 0.13.66](https://github.com/mcjeikk/monitor-esfuerzo-descargas/releases/tag/v0.13.66) puedes archivar un proyecto desde **Estado del monitor → Tableros**. En **Tu día** sus tareas quedan disponibles para consulta y sus horas siguen sumando en cada jornada. Para recuperar un tablero que antes habías ocultado, elige **Privacidad avanzada → Pasar a archivados** y pulsa **Guardar tableros**.
 
+## Actualizar el calendario
+
+Pulsa **Actualizar calendario** una sola vez. Cuando llega la copia nueva, ves la hora, las reuniones y las tareas de la jornada. Si OneDrive tarda, puedes seguir trabajando o cancelar la espera. Si estás editando, **Ver actualización** te permite decidir si reemplazas los cambios sin registrar.
+
 ## Consultar el historial
 
 En **Tu día → Ayuda → Llamadas y registros** puedes consultar las llamadas y los cambios de otras fechas sin perder el borrador. Para revisar un envío del día, elige **Ver detalle** en la fila **Registros**.
