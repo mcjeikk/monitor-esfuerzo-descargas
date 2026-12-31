@@ -32,6 +32,8 @@ Desde la [versión 0.13.66](https://github.com/mcjeikk/monitor-esfuerzo-descarga
 
 En **Tu día**, pulsa **Actualizar tareas** junto a la fecha para consultar el trabajo de la jornada. Si recibiste una invitación para hoy, pulsa **Actualizar calendario** en la fila **Calendario**. Con Outlook conectado, el monitor pide una copia nueva y consulta las tareas de hoy al mismo tiempo, aunque la última actualización haya sido hace unos segundos.
 
+El flujo estándar se ejecuta de lunes a viernes, de 07:00 a 19:30 (hora de Colombia), cada 30 minutos. Puedes solicitar una copia en cualquier momento. Las reuniones canceladas se excluyen de las sugerencias y del contador, aunque antes las hayas aceptado. Las tareas y las horas ya registradas se conservan.
+
 Si OneDrive tarda, puedes seguir trabajando o cancelar la espera. Si estás editando, **Ver actualización** te permite decidir si reemplazas los cambios sin registrar.
 
 ## Consultar el historial
